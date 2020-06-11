@@ -1,0 +1,7 @@
+Knitting is done by knitting or knotting the individual thread with twisted hands, turning and twisting with different loops. Knitting is a skill that is used in very different fields. For example, it has been used for the production of our dresses until the evolving of technology. It is also a useful hobby for people who want to show her/his creativity. Nowadays, knitting with high-quality yarn companies that offer various products such as Smart yarn has become more beautiful and colorful. Anyone can knit with a little help.
+
+Free knitting ideas
+
+In our site we have <a href="https://www.knittingideas.info/category/baby-knitting/">baby knitting patterns</a> for beginners and we are also providing various knitting ideas for experts. In our site you can find creative articles about <a href="https://www.knittingideas.info/">knitting ideas</a>. Our patterns aren’t all about dresses. We are also giving advices about toy patterns, blanket patterns and easier ways, tricks etc. You can follow our page to reach different knitting models. When you see different knitting models, you get new knitting ideas. These <a href="https://www.knittingideas.info/category/knitting/">free knitting patterns</a> enhance your creativity. if you are a beginner and looking for an instructor our site it's just for you. In the beginning it will be hard to knit but after our knitting patterns for beginners article you will be able to knit too.
+      
+
